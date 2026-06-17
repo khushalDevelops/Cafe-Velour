@@ -1,0 +1,73 @@
+/* ALL imports must be at the very top */
+/* @import url('https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap'); */
+
+@import "tailwindcss";
+
+@theme {
+  --font-playfair: "Playfair Display", serif;
+  --font-jost: "Jost", sans-serif;
+}
+
+/* --- Apply your fonts below --- */
+
+.herosection{
+    background:
+        radial-gradient(ellipse at 70% 40%, #4a2e1a 0%, transparent 60%),
+        linear-gradient(135deg, #1C120A 0%, #2d1d0e 50%, #1a1008 100%);
+}
+/* 
+@media (min-width: 768px){
+    .herosection{
+        background-image: url("/public/heroimgpc2.png");
+        object-fit: cover;
+    }
+} */
+
+/* .scroller::-webkit-scrollbar{
+    width: 0;
+} */
+
+#menuTrack{
+    -webkit-overflow-scrolling: touch;
+}
+
+.scroller{
+    overflow-x: auto;
+    /* gap: 1rem; */
+}
+
+
+.footer-border{
+    border-bottom: 0.1px solid #52525c;
+}
+
+.menu-border{
+    border-bottom: 0.1px solid #E8D5B7;
+}
+
+.infinity{
+    rotate: 90deg;
+}
+
+button:hover{
+    cursor: pointer;
+}
+
+.nav-i:hover{
+    color: #C8883A;
+}
+
+
+.nav-i:active{
+    color: #C8883A;
+}
+
+.track{
+    animation: scroller 15s linear infinite;
+}
+
+@keyframes scroller{
+    to{
+        transform:  translateX(-50%);
+    }
+}
